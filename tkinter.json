@@ -15,6 +15,7 @@
     "modules": [
         {
             "name": "tcl",
+            "config-opts": ["--disable-zipfs"],
             "buildsystem": "autotools",
             "subdir": "unix",
             "post-install": [
@@ -26,17 +27,19 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://prdownloads.sourceforge.net/tcl/tcl9.0.2-src.tar.gz",
-                    "sha256": "e074c6a8d9ba2cddf914ba97b6677a552d7a52a3ca102924389a05ccb249b520"
+                    "url": "https://prdownloads.sourceforge.net/tcl/tcl9.0.5-src.tar.gz",
+                    "sha256": "30976086a2aa577dca715736085d089ba32b4171f4fdac1798e115cf1b4e678d"
                 }
             ]
         },
         {
             "name": "tk",
+            "config-opts": ["--disable-zipfs"],
             "buildsystem": "autotools",
             "subdir": "unix",
             "post-install": [
-                "chmod 755 /app/lib/libtcl9tk*.so"
+                "chmod 755 /app/lib/libtcl9tk*.so",
+                "test -f /app/lib/tcl9.0/init.tcl && test -f /app/lib/tk9.0/tk.tcl"
             ],
             "cleanup": [
                 "/bin",
@@ -45,8 +48,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://prdownloads.sourceforge.net/tcl/tk9.0.2-src.tar.gz",
-                    "sha256": "76fb852b2f167592fe8b41aa6549ce4e486dbf3b259a269646600e3894517c76"
+                    "url": "https://prdownloads.sourceforge.net/tcl/tk9.0.5-src.tar.gz",
+                    "sha256": "89034276e316d4b0df9c94f3e7437e574d574751fc74880fc8bf0fffed69c629"
                 }
             ]
         }
