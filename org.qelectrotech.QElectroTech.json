@@ -48,20 +48,20 @@
         },
         {
           "type": "archive",
-          "url": "https://github.com/itay-grudev/SingleApplication/archive/refs/tags/v3.5.3.tar.gz",
-          "sha256": "3b0ed428544c0b21cd7d3369468d3af544789fd0fbe31e493b7f311621acd7e9",
+          "url": "https://github.com/itay-grudev/SingleApplication/archive/refs/tags/v3.5.6.tar.gz",
+          "sha256": "0a2c7608db19767a14a098cf8ba34eb19a9ccdfb5e8ef2e0027d51451c1fa18d",
           "dest": "SingleApplication"
         },
         {
           "type": "archive",
-          "url": "https://github.com/qelectrotech/qelectrotech-elements/archive/3b12bc579b99932e3fe307ea1e44b8c1c6d1d5c9.tar.gz",
-          "sha256": "f05d3115ef5b8a67f9d73c11a59772dc429a51d705099d6fb9414eab954b6f58",
+          "url": "https://github.com/qelectrotech/qelectrotech-elements/archive/0bd2d011b19dc4970977e006fa7e7814110f05c0.tar.gz",
+          "sha256": "8eeab95341fc20a3a0cba767f9ccf7329fc8deaf593df3a67f87a179ed315d63",
           "dest": "elements"
         },
         {
           "type": "archive",
-          "url": "https://github.com/jothepro/doxygen-awesome-css/archive/refs/tags/v2.3.4.tar.gz",
-          "sha256": "54d515327b559cd18c6f4d3e8a46e0facc635be1967fb69526f977285922960e",
+          "url": "https://github.com/jothepro/doxygen-awesome-css/archive/refs/tags/v2.5.0.tar.gz",
+          "sha256": "959b6e9369a0f5c7c0a9beba34b18a02bc5e788e68f6733975908f133a784dd5",
           "dest": "doxygen-awesome-css"
         },
         {
